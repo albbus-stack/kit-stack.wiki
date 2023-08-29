@@ -1,7 +1,7 @@
 .Main 1
 [%collapsible%open]
 ====
-* link:./new-page[New Page]
+* link:./New-Page[New Page]
 * link:./subitem2[Subitem 2]
 ====
 .Main 2
