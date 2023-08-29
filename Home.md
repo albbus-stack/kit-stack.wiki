@@ -2,7 +2,7 @@
      <img src="https://svgshare.com/i/vcw.svg" height="250"/>
 </p>
 <h3 align="center">
-     Welcome to the <i>kit-stack wiki</i>!
+     📚&nbsp; Welcome to the <i>kit-stack wiki</i>! &nbsp;📚
 </h3>
 <h3 align="center">- - -</h3>
 <p align="center">
