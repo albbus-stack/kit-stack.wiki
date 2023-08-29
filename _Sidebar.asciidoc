@@ -1,10 +1,10 @@
-.🔧 *Development*
+.🔧 Development
 [%collapsible%open]
 ====
 * link:./New-Page[New Page]
 * link:./subitem2[Subitem 2]
 ====
-.🚀 *Production*
+.🚀 Production
 [%collapsible%open]
 ====
 * link:./subitem3[Subitem 3]
