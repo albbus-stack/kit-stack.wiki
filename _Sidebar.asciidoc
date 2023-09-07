@@ -1,7 +1,7 @@
 .🔧 Development
 [%collapsible%open]
 ====
-* link:./New-Page[New Page]
+* link:./Development-Scripts[Development Scripts]
 * link:./subitem2[Subitem 2]
 ====
 .🚀 Production
