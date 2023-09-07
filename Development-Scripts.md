@@ -21,6 +21,13 @@
 "lang:studio": "pnpm dlx @inlang/cli open editor",
 ```
 
+## Storybook scripts
+
+```json
+"storybook": "STORYBOOK=true storybook dev -p 6006",
+"build-storybook": "STORYBOOK=true storybook build"
+```
+
 ## Prettier scripts
 
 ```json
@@ -38,11 +45,4 @@
 
 ```json
 "vercel:build": "pnpm db:generate && pnpm db:deploy && pnpm vite:build",
-```
-
-## Storybook scripts
-
-```json
-"storybook": "STORYBOOK=true storybook dev -p 6006",
-"build-storybook": "STORYBOOK=true storybook build"
 ```
