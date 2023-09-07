@@ -1,0 +1,48 @@
+## Dev & Build scripts
+
+```json
+"dev": "pnpm db:generate && pnpm vite:dev",
+"build": "pnpm db:generate && pnpm vite:build",
+```
+
+## Prisma scripts
+
+```json
+"db:generate": "pnpm with-env prisma generate",
+"db:push": "pnpm with-env prisma db push",
+"db:migrate": "pnpm with-env prisma migrate dev",
+"db:deploy": "pnpm with-env prisma migrate deploy",
+"db:studio": "pnpm with-env prisma studio",
+```
+
+## Inlang script
+
+```json
+"lang:studio": "pnpm dlx @inlang/cli open editor",
+```
+
+## Prettier scripts
+
+```json
+"lint": "prettier --plugin-search-dir . --check . && eslint .",
+"format": "prettier --plugin-search-dir . --write .",
+```
+
+## Environment sync & check script
+
+```json
+"env:sync": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+```
+
+## Vercel build script
+
+```json
+"vercel:build": "pnpm db:generate && pnpm db:deploy && pnpm vite:build",
+```
+
+## Storybook scripts
+
+```json
+"storybook": "STORYBOOK=true storybook dev -p 6006",
+"build-storybook": "STORYBOOK=true storybook build"
+```
