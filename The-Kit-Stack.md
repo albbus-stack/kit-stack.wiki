@@ -4,7 +4,7 @@
 
 ## 🎨 DaisyUI
 
- For the design system, the stack uses Tailwind CSS with DaisyUI and Heroicons. Additionally, the project includes Fontsource for font management.
+ For the design system, the stack uses Tailwind CSS with DaisyUI and Heroicons. Additionally, the project includes Fontsource for font management. Storybook is also available for UI testing.
 
 ## 🧹 Prisma + tRPC
 
@@ -12,11 +12,15 @@
 
 ## 🔐 Supabase Auth
 
- Supabase Auth handles authentication, covering sign up, sign in, sign out, forgot password, change password, change email, change username, and account deletion. To further optimize the application, consideration is given to adding JWT validation to the tRPC server, reducing the number of requests to the Supabase API.
+ Supabase Auth handles authentication, covering sign up, sign in, sign out, forgot password, change password, change email, change username, and account deletion.
 
 ## 📝 Felte
 
  Felte is integrated into the stack for form validation, ensuring a smooth and robust experience when dealing with form submissions and errors.
+
+## 📚 Inlang
+
+Inlang provides straightforward APIs to deal with internationalization (multiple languages and language switching), the app includes an example of its use with two languages.
 
 ## 🤖 Vercel
 
