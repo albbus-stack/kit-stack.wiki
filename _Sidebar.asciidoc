@@ -1,7 +1,8 @@
-
-⚙ link:./Setup-Script[Setup Script]
- +
- +
+.⚙ Setup
+[%collapsible%open]
+====
+* link:./Install-Script[Install Script]
+====
 
 .🔧 Development
 [%collapsible%open]
@@ -9,6 +10,7 @@
 * link:./Development-Scripts[Development Scripts]
 * link:./Environment-Variables[Environment Variables]
 ====
+
 .🚀 Production
 [%collapsible%open]
 ====
