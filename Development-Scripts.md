@@ -1,9 +1,10 @@
-This is a list of all the available `pnpm` scripts, they all have prefixes indicating their category (excluding the dev & build scripts):
+This is a list of all the available `pnpm` scripts, they all have prefixes indicating their category (excluding the dev, build and lint scripts):
 * `db:`
 * `lang:`
 * `storybook:`
 * `env:`
 * `vercel:`
+* `vite:` *- not listed*
 
 ## Dev & Build scripts
 
