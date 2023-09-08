@@ -15,5 +15,4 @@
 [%collapsible%open]
 ====
 * link:./Vercel-Configuration[Vercel Configuration]
-* link:./subitem4[Subitem 4]
 ====
