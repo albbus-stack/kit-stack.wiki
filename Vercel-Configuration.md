@@ -26,6 +26,6 @@ If you need to change the prisma schema on your production database, you can run
 
 Finally, run another vercel build to apply the changes:
   
- ```bash
-    vercel .
+```bash
+vercel .
 ```
