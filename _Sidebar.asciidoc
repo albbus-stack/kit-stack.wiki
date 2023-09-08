@@ -7,7 +7,7 @@
 [%collapsible%open]
 ====
 * link:./Development-Scripts[Development Scripts]
-* link:./subitem2[Subitem 2]
+* link:./Environment-Variables[Environment Variables]
 ====
 .🚀 Production
 [%collapsible%open]
