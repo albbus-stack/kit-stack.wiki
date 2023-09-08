@@ -7,13 +7,15 @@ You can easily clone this project using git or you can use one of the install sc
 ## Unix
 
  ```bash
-curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh | sudo bash -c "./install.sh my-kit-stack"
+curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh \
+    | sudo bash -c "./install.sh my-kit-stack"
 ```
 
 ## Windows
 
 ```bash
-iwr https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.ps1 -useb | iex -ArgumentList "folderName=my-kit-stack"
+iwr https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.ps1 -useb `
+    | iex -ArgumentList "folderName=my-kit-stack"
 ```
 
 ## For clarity
