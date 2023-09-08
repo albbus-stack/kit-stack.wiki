@@ -15,13 +15,13 @@
 "db:studio": "pnpm with-env prisma studio",
 ```
 
-## Inlang script
+## Inlang editor script
 
 ```json
 "lang:studio": "pnpm dlx @inlang/cli open editor",
 ```
 
-## Storybook scripts
+## Storybook dev & build scripts
 
 ```json
 "storybook": "STORYBOOK=true storybook dev -p 6006",
