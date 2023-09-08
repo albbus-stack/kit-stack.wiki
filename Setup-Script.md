@@ -25,6 +25,8 @@ These two scripts do the following:
 * Install the dependencies & sync env
 * Create a new empty repo
 
+### The code
+
 ```bash
 git clone https://github.com/albbus-stack/kit-stack.git $folderName
 cd $folderName
