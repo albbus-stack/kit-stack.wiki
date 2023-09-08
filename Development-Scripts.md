@@ -1,3 +1,10 @@
+This is a list of all the available `pnpm` scripts, they all have prefixes indicating their category (excluding the dev & build scripts):
+* `db:`
+* `lang:`
+* `storybook:`
+* `env:`
+* `vercel:`
+
 ## Dev & Build scripts
 
 ```json
@@ -25,7 +32,7 @@
 
 ```json
 "storybook": "STORYBOOK=true storybook dev -p 6006",
-"build-storybook": "STORYBOOK=true storybook build"
+"storybook:build": "STORYBOOK=true storybook build"
 ```
 
 ## Prettier scripts
