@@ -1,6 +1,7 @@
 .⚙ Setup
 [%collapsible%open]
 ====
+* link:./The-Kit-Stack[The Kit Stack]
 * link:./Install-Script[Install Script]
 ====
 
