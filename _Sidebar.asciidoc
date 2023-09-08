@@ -12,6 +12,6 @@
 .🚀 Production
 [%collapsible%open]
 ====
-* link:./subitem3[Subitem 3]
+* link:./Vercel-Configuration[Vercel Configuration]
 * link:./subitem4[Subitem 4]
 ====
