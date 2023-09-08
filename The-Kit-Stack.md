@@ -8,7 +8,7 @@
 
 ## 🧹 Prisma + tRPC
 
- Prisma, the database ORM, is combined with tRPC for typesafe API calls. Future plans include adding tRPC CRUD operations for the user model.
+ Prisma, the database ORM, is combined with tRPC for typesafe API calls.
 
 ## 🔐 Supabase Auth
 
