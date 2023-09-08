@@ -20,8 +20,6 @@
  postgresql://postgres:password@localhost:5432/postgres 
  ```
   
- For the final deployment if you use Supabase you can find this URL under `Project Settings > Database > Connection string > URI`, linked [here](https://supabase.com/dashboard/project/_/settings/database). Make sure you insert the correct database password into the string, you can reset it on the same page.
-  
  2. Once you are done with the configuration, create the database tables on your local postgres server:
   
  ```bash
