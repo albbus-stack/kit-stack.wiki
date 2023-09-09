@@ -32,8 +32,9 @@ This is a list of all the available `pnpm` scripts, they all have prefixes indic
 ## Storybook dev & build scripts
 
 ```json
-"storybook": "STORYBOOK=true storybook dev -p 6006",
-"storybook:build": "STORYBOOK=true storybook build"
+"storybook": "STORYBOOK=true storybook dev -p 6006 -s static",
+"storybook:build": "STORYBOOK=true storybook build -s static",
+"storybook:serve": "pnpm dlx serve storybook-static"
 ```
 
 ## Prettier scripts
