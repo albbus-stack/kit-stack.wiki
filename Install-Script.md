@@ -2,7 +2,7 @@ You can easily clone this project using git or you can use one of the install sc
 
 **Remember to change the `my-kit-stack` at the end of the one liner with your desired folder name to clone the project into.**
 
-**After the script is finished you can insert your [Environment Variables](https://github.com/albbus-stack/kit-stack/wiki/Environment-Variables) in the `.env.local` file and run `pnpm dev` to start the server.**
+**After the script is finished you can insert your [Environment Variables](https://github.com/albbus-stack/kit-stack/wiki/Environment-Variables) in the `.env.local` file and run `bun dev` to start the server.**
 
 ## Unix
 
