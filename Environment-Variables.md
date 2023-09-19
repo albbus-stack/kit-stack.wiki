@@ -23,11 +23,11 @@
  2. Once you are done with the configuration, create the database tables on your local postgres server:
   
  ```bash
- pnpm db:push 
+ bun db:push 
  ```
   
  3. Finally, start the development server:
   
  ```bash
- pnpm dev 
+ bun dev 
  ```
