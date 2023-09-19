@@ -9,24 +9,22 @@ This is a list of all the available `pnpm` scripts, they all have prefixes indic
 ## Dev & Build scripts
 
 ```json
-"dev": "pnpm db:generate && pnpm vite:dev",
-"build": "pnpm db:generate && pnpm vite:build",
+"dev": "bun db:generate && bun vite:dev",
+"build": "bun db:generate && bun vite:build",
 ```
 
 ## Prisma scripts
 
 ```json
-"db:generate": "pnpm with-env prisma generate",
-"db:push": "pnpm with-env prisma db push",
-"db:migrate": "pnpm with-env prisma migrate dev",
-"db:deploy": "pnpm with-env prisma migrate deploy",
-"db:studio": "pnpm with-env prisma studio",
+"db:generate": "bun with-env drizzle-kit generate:pg",
+"db:push": "bun with-env drizzle-kit push:pg",
+"db:studio": "bun with-env drizzle-kit studio",
 ```
 
 ## Inlang editor script
 
 ```json
-"lang:studio": "pnpm dlx @inlang/cli open editor",
+"lang:studio": "bun x @inlang/cli open editor",
 ```
 
 ## Storybook dev & build scripts
@@ -34,7 +32,7 @@ This is a list of all the available `pnpm` scripts, they all have prefixes indic
 ```json
 "storybook": "STORYBOOK=true storybook dev -p 6006 -s static",
 "storybook:build": "STORYBOOK=true storybook build -s static",
-"storybook:serve": "pnpm dlx serve storybook-static"
+"storybook:serve": "bun x serve storybook-static"
 ```
 
 ## Prettier scripts
@@ -53,5 +51,5 @@ This is a list of all the available `pnpm` scripts, they all have prefixes indic
 ## Vercel build script
 
 ```json
-"vercel:build": "pnpm db:generate && pnpm db:deploy && pnpm vite:build",
+"vercel:build": "bun db:push && bun vite:build",
 ```
