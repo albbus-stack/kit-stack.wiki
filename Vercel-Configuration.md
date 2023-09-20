@@ -3,7 +3,7 @@
 Head over to <https://vercel.com> and create an account. Then install the Vercel CLI:
   
  ```bash
- pnpm install -g vercel 
+ bun i -g vercel 
  ```
   
 ### **2. Upload to Vercel**
