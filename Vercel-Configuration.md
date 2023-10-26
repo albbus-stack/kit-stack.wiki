@@ -16,7 +16,7 @@ Run `vercel login` and then `vercel .` from the root of the project to deploy yo
 
 ### **3. Add Environment variables**
 
- In both cases you have to upload your environment variables under `Project Settings > Environment Variables`, linked [here](https://vercel.com/dashboard/). You can drag and drop your `.env.local` file. You should also change the `DATABASE_URL` variable with the connection string to your production database and all the other keys to production keys, not the test ones.
+ In both cases you have to upload your environment variables under `Project Settings > Environment Variables`, youu can find that in the dashboard linked [here](https://vercel.com/dashboard/). You can drag and drop your `.env.local` file. You should also change the `DATABASE_URL` variable with the connection string to your production database and all the other keys to production keys, not the test ones.
 
 For the final deployment if you use Supabase you can find the URL under `Project Settings > Database > Connection string > URI`, linked [here](https://supabase.com/dashboard/project/_/settings/database). Make sure you insert the correct database password into the string, you can reset it on the same page.
 
