@@ -13,7 +13,7 @@ This is a list of all the available `bun` scripts, they all have prefixes indica
 "build": "bun db:generate && bun vite:build",
 ```
 
-## Prisma scripts
+## Drizzle scripts
 
 ```json
 "db:generate": "bun with-env drizzle-kit generate:pg",
