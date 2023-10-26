@@ -4,7 +4,6 @@ This is a list of all the available `bun` scripts, they all have prefixes indica
 * `storybook:`
 * `env:`
 * `vercel:`
-* `vite:` *- not listed*
 
 ## Dev & Build scripts
 
