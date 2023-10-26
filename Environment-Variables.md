@@ -3,12 +3,6 @@
  1. Open the `.env.local` file, this is where you will store your environment variables.
   
  2. Fill in `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` with your `Project URL` and Supabase credentials. You can find both of them in your Supabase Dashboard under `Project Settings > API > Project API keys`, linked [here](https://supabase.com/dashboard/project/_/settings/api).
-
-## 💳 Configure Stripe (Optional)
-
- 1. Create a Stripe account and get your API keys from the [dashboard](https://dashboard.stripe.com/test/apikeys).
-  
- 2. Fill in `STRIPE_PUBLIC_KEY` and `STRIPE_SECRET_KEY` with your Stripe keys (publishable and secret).
   
 ## 🔋 Configure Prisma
   
@@ -31,3 +25,9 @@
  ```bash
  bun dev 
  ```
+
+## 💳 Configure Stripe (Optional)
+
+ 1. Create a Stripe account and get your API keys from the [dashboard](https://dashboard.stripe.com/test/apikeys).
+  
+ 2. Fill in `STRIPE_PUBLIC_KEY` and `STRIPE_SECRET_KEY` with your Stripe keys (publishable and secret).
