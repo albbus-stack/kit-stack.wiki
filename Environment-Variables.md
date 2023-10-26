@@ -4,7 +4,7 @@
   
  2. Fill in `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` with your `Project URL` and Supabase credentials. You can find both of them in your Supabase Dashboard under `Project Settings > API > Project API keys`, linked [here](https://supabase.com/dashboard/project/_/settings/api).
 
-## 💳 Configure Stripe
+## 💳 Configure Stripe (Optional)
 
  1. Create a Stripe account and get your API keys from the [dashboard](https://dashboard.stripe.com/test/apikeys).
   
