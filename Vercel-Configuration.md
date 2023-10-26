@@ -24,7 +24,7 @@ If you need to change the prisma schema on your production database, you can run
 
 ### **4. Rebuild**
 
-Finally, run another vercel build to apply the changes:
+Finally, run another vercel build to apply the changes or just push to the repo if you used the Github integration:
   
 ```bash
 vercel .
