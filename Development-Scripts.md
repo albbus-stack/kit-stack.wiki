@@ -9,7 +9,7 @@ This is a list of all the available `bun` scripts, they all have prefixes indica
 
 ```json
 "dev": "bun db:generate && bun vite:dev",
-"build": "bun db:generate && bun vite:build",
+"build": "bun lang:build && bun db:generate && bun vite:build",
 ```
 
 ## Drizzle scripts
@@ -34,13 +34,6 @@ This is a list of all the available `bun` scripts, they all have prefixes indica
 "storybook:serve": "bun x serve storybook-static"
 ```
 
-## Prettier scripts
-
-```json
-"lint": "prettier --plugin-search-dir . --check . && eslint .",
-"format": "prettier --plugin-search-dir . --write .",
-```
-
 ## Environment sync & check script
 
 ```json
@@ -50,5 +43,5 @@ This is a list of all the available `bun` scripts, they all have prefixes indica
 ## Vercel build script
 
 ```json
-"vercel:build": "bun db:push && bun vite:build",
+"vercel:build": "bun lang:build && bun db:push && bun vite:build",
 ```
