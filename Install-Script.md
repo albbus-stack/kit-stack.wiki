@@ -11,14 +11,13 @@ curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.s
     | sudo bash -c "./install.sh my-kit-stack"
 ```
 
-## Windows
+## Windows (discontinued)
 
-Discontinued since we use Bun that is only available on Unix systems. If you have Windows just use WSL, install Bun on there and refer to the script above.
+If you have Windows just use WSL, install Bun on there and refer to the script above.
 
-```bash
-iwr https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.ps1 -useb `
-    | iex -ArgumentList "folderName=my-kit-stack"
-```
+> Discontinued since Bun is only available on Unix systems. This was the old script:
+>
+> `iwr https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.ps1 -useb | iex -ArgumentList "folderName=my-kit-stack"`
 
 ## For clarity
 
