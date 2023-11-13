@@ -20,9 +20,10 @@ This is a list of all the available `bun` scripts, they all have prefixes indica
 "db:studio": "bun with-env drizzle-kit studio",
 ```
 
-## Inlang editor script
+## Inlang internationalization scripts
 
 ```json
+"lang:build": "paraglide-js compile --project ./project.inlang.json",
 "lang:studio": "bun x @inlang/cli open editor",
 ```
 
