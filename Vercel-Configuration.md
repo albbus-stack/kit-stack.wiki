@@ -20,7 +20,7 @@ Run `vercel login` and then `vercel .` from the root of the project to deploy yo
 
 For the final deployment if you use Supabase you can find the URL under `Project Settings > Database > Connection string > URI`, linked [here](https://supabase.com/dashboard/project/_/settings/database). Make sure you insert the correct database password into the string, you can reset it on the same page.
 
-If you need to change the prisma schema on your production database, you can run `vercel db:migrate` to generate a new migration file while preserving the data, then Vercel will automatically run `vercel db:deploy` on the server to apply the changes for every commit.
+If you need to change the prisma schema on your production database, you can run `bun db:migrate` to generate a new migration file while preserving the data, then Vercel will automatically run `bun db:deploy` on the server to apply the changes for every commit.
 
 ### **4. Rebuild**
 
