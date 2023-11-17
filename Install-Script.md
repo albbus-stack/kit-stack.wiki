@@ -7,13 +7,13 @@ You can easily clone this project using git or you can use one of the install sc
 ## Unix
 
 ```bash
-curl -sL https://tinyurl.com/kit-stack | bash -s "<folderName>"
+curl -sL https://tinyurl.com/kit-stack | bash -e -s "<folderName>"
 ```
 
 or with the complete url, not shortened:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh | bash -s "<folderName>"
+curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh | bash -e -s "<folderName>"
 ```
 
 ## Windows (discontinued)
