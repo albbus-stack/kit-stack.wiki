@@ -46,4 +46,4 @@ git init
 
 ### Screenshot
 
-![carbon](https://github.com/albbus-stack/kit-stack/assets/57916483/b46f4e62-6a83-4fe7-a340-706d28fad44c)
+![carbon(1)](https://github.com/albbus-stack/kit-stack/assets/57916483/02d8333a-a358-4175-b46a-2129feb19f2a)
