@@ -7,7 +7,7 @@ You can easily clone this project using git or you can use one of the install sc
 ## Unix
 
  ```bash
-curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh | bash -s "kit-stack"
+curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh | bash -s "my-kit-stack"
 ```
 
 ## Windows (discontinued)
