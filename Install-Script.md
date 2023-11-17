@@ -43,3 +43,7 @@ bun env:sync
 
 git init
 ```
+
+### Screenshot
+
+![carbon](https://github.com/albbus-stack/kit-stack/assets/57916483/b46f4e62-6a83-4fe7-a340-706d28fad44c)
