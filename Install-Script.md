@@ -7,8 +7,7 @@ You can easily clone this project using git or you can use one of the install sc
 ## Unix
 
  ```bash
-curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh \
-    | sudo bash -c "./install.sh my-kit-stack"
+curl -sL https://raw.githubusercontent.com/albbus-stack/kit-stack/main/install.sh | bash -s "kit-stack"
 ```
 
 ## Windows (discontinued)
@@ -39,6 +38,7 @@ mv .env.local.example .env.local
 
 bun install
 bun db:generate
+bun lang:build
 bun env:sync
 
 git init
