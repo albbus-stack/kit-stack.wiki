@@ -24,7 +24,7 @@ If you need to change the prisma schema on your production database, you can run
 
 ### **4. Change Node version**
 
-Head over in your Project Settings > General > Node.js Version and select `20.x` from the dropdown.
+Head over in your `Project Settings > General > Node.js Version` and select `20.x` from the dropdown.
 
 ### **5. Rebuild**
 
