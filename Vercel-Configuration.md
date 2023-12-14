@@ -22,7 +22,11 @@ For the final deployment if you use Supabase you can find the URL under `Project
 
 If you need to change the prisma schema on your production database, you can run `bun db:migrate` to generate a new migration file while preserving the data, then Vercel will automatically run `bun db:deploy` on the server to apply the changes for every commit.
 
-### **4. Rebuild**
+### **4. Change Node version**
+
+Head over in your Project Settings > General > Node.js Version and select `20.x` from the dropdown.
+
+### **5. Rebuild**
 
 Finally, run another vercel build to apply the changes or just push to the repo if you used the Github integration:
   
